@@ -1,0 +1,46 @@
+{"timestamp":"00:00:03.729","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:03.729","source":"Server","level":"LOG","message":"  We detected TypeScript in your project and reconfigured your tsconfig.json file for you."}
+{"timestamp":"00:00:03.730","source":"Server","level":"LOG","message":"  The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:\n"}
+{"timestamp":"00:00:03.730","source":"Server","level":"LOG","message":"  \t- include was updated to add '.next/dev/types/**/*.ts'"}
+{"timestamp":"00:00:03.730","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:03.731","source":"Server","level":"LOG","message":"  The following mandatory changes were made to your tsconfig.json:\n"}
+{"timestamp":"00:00:03.731","source":"Server","level":"LOG","message":"  \t- jsx was set to react-jsx (next.js uses the React automatic runtime)"}
+{"timestamp":"00:00:03.731","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:04.371","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:04.374","source":"Server","level":"LOG","message":"✓ Generated AGENTS.md for AI agents. Set `agentRules: false` in next.config to disable."}
+{"timestamp":"00:00:04.380","source":"Server","level":"LOG","message":"✓ Generated upgrade instructions in AGENTS.md. Set `experimental.agentUpgrade: false` in next.config to disable."}
+{"timestamp":"00:00:09.663","source":"Server","level":"LOG","message":"  Turbopack has seen frequent file updates and is waiting for the filesystem to settle (0.5s elapsed so far; last modified: \"\\\\\\\\?\\\\C:\\\\Users\\\\benit\\\\PlataformaEducativa\\\\node_modules\\\\next\\\\dist\\\\server\\\\route-modules\\\\app-page\\\\vendored\\\\rsc\")."}
+{"timestamp":"00:00:10.651","source":"Server","level":"LOG","message":"  Turbopack has seen frequent file updates and is waiting for the filesystem to settle (1.5s elapsed so far; last modified: \"\\\\\\\\?\\\\C:\\\\Users\\\\benit\\\\PlataformaEducativa\\\\node_modules\\\\next\\\\dist\\\\esm\\\\lib\\\\metadata\\\\generate\")."}
+{"timestamp":"00:00:12.091","source":"Server","level":"LOG","message":"○ Compiling / ..."}
+{"timestamp":"00:00:18.833","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:00:27.058","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:00:50.072","source":"Server","level":"LOG","message":"  Turbopack has seen frequent file updates and is waiting for the filesystem to settle (0.5s elapsed so far; last modified: \"\\\\\\\\?\\\\C:\\\\Users\\\\benit\\\\PlataformaEducativa\\\\node_modules\\\\next\\\\dist\\\\lib\\\\upgrade\")."}
+{"timestamp":"00:07:14.778","source":"Server","level":"LOG","message":"✓ Compiled in 171ms"}
+{"timestamp":"00:08:16.970","source":"Server","level":"LOG","message":"✓ Compiled in 147ms"}
+{"timestamp":"00:08:45.143","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:19:01.479","source":"Server","level":"LOG","message":"✓ Compiled in 154ms"}
+{"timestamp":"00:19:12.328","source":"Server","level":"LOG","message":"✓ Compiled in 96ms"}
+{"timestamp":"00:20:25.067","source":"Server","level":"LOG","message":"✓ Compiled in 117ms"}
+{"timestamp":"00:20:50.615","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:26:38.018","source":"Server","level":"LOG","message":"✓ Compiled in 127ms"}
+{"timestamp":"00:27:21.456","source":"Server","level":"LOG","message":"✓ Compiled in 157ms"}
+{"timestamp":"00:28:03.076","source":"Server","level":"LOG","message":"✓ Compiled in 190ms"}
+{"timestamp":"00:31:23.284","source":"Server","level":"LOG","message":"✓ Compiled in 502ms"}
+{"timestamp":"00:31:56.100","source":"Server","level":"LOG","message":"✓ Compiled in 132ms"}
+{"timestamp":"00:33:32.722","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:37:12.059","source":"Server","level":"LOG","message":"✓ Compiled in 138ms"}
+{"timestamp":"00:37:18.588","source":"Server","level":"LOG","message":"✓ Compiled in 107ms"}
+{"timestamp":"00:38:12.660","source":"Server","level":"LOG","message":"✓ Compiled in 165ms"}
+{"timestamp":"00:38:36.800","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:38:39.866","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:42:59.151","source":"Server","level":"LOG","message":"✓ Compiled in 90ms"}
+{"timestamp":"00:43:41.224","source":"Server","level":"LOG","message":"✓ Compiled in 138ms"}
+{"timestamp":"00:44:13.427","source":"Server","level":"LOG","message":"✓ Compiled in 147ms"}
+{"timestamp":"00:44:40.980","source":"Server","level":"LOG","message":"✓ Compiled in 206ms"}
+{"timestamp":"00:45:15.013","source":"Server","level":"LOG","message":"✓ Compiled in 184ms"}
+{"timestamp":"00:49:16.827","source":"Server","level":"LOG","message":"✓ Compiled in 175ms"}
+{"timestamp":"00:50:35.819","source":"Server","level":"LOG","message":"✓ Compiled in 144ms"}
+{"timestamp":"00:51:01.772","source":"Server","level":"LOG","message":"✓ Compiled in 183ms"}
+{"timestamp":"00:55:50.061","source":"Server","level":"LOG","message":"✓ Compiled in 161ms"}
+{"timestamp":"00:56:54.560","source":"Server","level":"LOG","message":"✓ Compiled in 163ms"}
+{"timestamp":"00:57:36.191","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}

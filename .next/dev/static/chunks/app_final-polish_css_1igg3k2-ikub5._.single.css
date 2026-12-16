@@ -1,0 +1,136 @@
+/* [project]/app/final-polish.css [app-client] (css) */
+.species-facts, .species-factline, .search kbd, .bell {
+  display: none !important;
+}
+
+.rank-row {
+  text-align: left;
+  width: 100%;
+  font: inherit;
+  cursor: pointer;
+  border: 0;
+  transition: background .15s;
+}
+
+.rank-row:hover {
+  background: #edf2e8;
+}
+
+.map-marker small {
+  display: none;
+}
+
+.map-marker {
+  border-radius: 50%;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  min-height: 42px;
+  padding: 0;
+  font-size: 23px;
+  position: absolute;
+}
+
+.map-marker:hover, .map-marker:focus-visible {
+  z-index: 8;
+  border-radius: 10px;
+  justify-content: flex-start;
+  width: auto;
+  height: auto;
+  min-height: 42px;
+  padding: 8px 12px;
+}
+
+.map-marker:hover small, .map-marker:focus-visible small {
+  white-space: normal;
+  max-width: 220px;
+  font-size: 10px;
+  line-height: 1.4;
+  display: block;
+}
+
+.marker-wolf:after, .marker-woodpecker:after, .marker-socorro:after, .marker-seal:after {
+  display: none;
+}
+
+.filter-panel {
+  z-index: 6;
+  background: #fff;
+  border: 1px solid #e8eae2;
+  border-radius: 9px;
+  gap: 10px;
+  width: 245px;
+  padding: 14px;
+  display: grid;
+  position: absolute;
+  top: calc(100% + 7px);
+  right: 0;
+  box-shadow: 0 8px 22px #263a2c20;
+}
+
+.search-row {
+  position: relative;
+}
+
+.filter-panel label {
+  color: #637262;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 10px;
+  display: flex;
+}
+
+.filter-panel select {
+  color: #405143;
+  background: #fff;
+  border: 1px solid #e4e7dd;
+  border-radius: 5px;
+  padding: 7px;
+  font: 10px DM Sans;
+}
+
+.filter-panel > button {
+  color: #406046;
+  cursor: pointer;
+  background: #eef2e9;
+  border: 0;
+  border-radius: 5px;
+  justify-self: end;
+  padding: 7px 10px;
+  font: 600 9px DM Sans;
+}
+
+.filter-active {
+  background: #edf1e9;
+  border-color: #b9c7af;
+}
+
+.visual-dark .filter-panel {
+  background: #202f25;
+  border-color: #405244;
+}
+
+.visual-dark .filter-panel label {
+  color: #e2ebdf;
+}
+
+.visual-dark .filter-panel select {
+  color: #eff3e9;
+  background: #26372b;
+  border-color: #526353;
+}
+
+.map-marker {
+  --tip-bg: #fffefa;
+}
+
+.map-marker:hover, .map-marker:focus-visible {
+  background: #fffefa;
+  border-color: #93a582;
+}
+
+.rank-person small {
+  pointer-events: none;
+}
+
+/*# sourceMappingURL=app_final-polish_css_1igg3k2-ikub5._.single.css.map*/

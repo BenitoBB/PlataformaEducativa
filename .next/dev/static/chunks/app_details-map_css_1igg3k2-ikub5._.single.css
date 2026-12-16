@@ -1,0 +1,145 @@
+/* [project]/app/details-map.css [app-client] (css) */
+.setting-row:has(.font-current) {
+  display: none !important;
+}
+
+.map-land {
+  background: #e8ecdf url("https://commons.wikimedia.org/wiki/Special:Redirect/file/Entidades_federativas_de_M%C3%A9xico.svg") center / contain no-repeat !important;
+}
+
+.mexico-svg {
+  display: none !important;
+}
+
+.map-marker {
+  background: #fff;
+  border: 1px solid #b7c2ae;
+  padding: 7px 10px;
+  box-shadow: 0 2px 8px #293a2a35;
+}
+
+.map-marker small {
+  color: #263b2b;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.detail-modal h2 {
+  margin: 6px 0;
+  font-family: Playfair Display;
+  font-size: 24px;
+}
+
+.detail-modal > i {
+  color: #778675;
+  font: italic 13px Playfair Display;
+}
+
+.detail-modal > p {
+  color: #687668;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.detail-art {
+  border-radius: 10px;
+  place-items: center;
+  height: 130px;
+  margin-bottom: 20px;
+  font-size: 68px;
+  display: grid;
+}
+
+.detail-video {
+  border-radius: 10px;
+  place-items: center;
+  height: 190px;
+  margin-bottom: 20px;
+  display: grid;
+  position: relative;
+}
+
+.detail-video > span {
+  font-size: 65px;
+}
+
+.detail-video > button {
+  color: #2f6044;
+  background: #ffffffde;
+  border: 0;
+  border-radius: 50%;
+  width: 46px;
+  height: 46px;
+  font-size: 16px;
+  position: absolute;
+}
+
+.detail-video > small {
+  color: #fff;
+  background: #233b2ddd;
+  border-radius: 4px;
+  padding: 4px 7px;
+  font-size: 9px;
+  position: absolute;
+  bottom: 10px;
+  right: 12px;
+}
+
+.detail-facts {
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 17px;
+  display: grid;
+}
+
+.detail-facts > div {
+  background: #f3f5ed;
+  border-radius: 7px;
+  padding: 12px;
+}
+
+.detail-facts span, .detail-facts b {
+  display: block;
+}
+
+.detail-facts span {
+  text-transform: uppercase;
+  letter-spacing: .7px;
+  color: #849080;
+  font-size: 8px;
+}
+
+.detail-facts b {
+  color: #3e5741;
+  margin-top: 5px;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.visual-dark .detail-facts > div {
+  background: #334535;
+}
+
+.visual-dark .detail-facts b {
+  color: #e1eadc;
+}
+
+.visual-dark .detail-modal > p {
+  color: #ced8cb;
+}
+
+@media (max-width: 700px) {
+  .map-land {
+    background-size: contain !important;
+  }
+
+  .detail-facts {
+    grid-template-columns: 1fr;
+  }
+
+  .detail-video {
+    height: 150px;
+  }
+}
+
+/*# sourceMappingURL=app_details-map_css_1igg3k2-ikub5._.single.css.map*/
