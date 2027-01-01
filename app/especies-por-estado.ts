@@ -1,0 +1,22 @@
+export const nomFuente = "https://dof.gob.mx/abrirPDF.php?anio=2026&archivo=21122026-MAT.pdf";
+
+export type FichaRegional = {
+  nombre: string; cientifico: string; icono: string; estados: string[];
+  nota: string; fuente: string; videoNombre?: string; fuenteExtra?: string;
+};
+
+// Selección inicial de referencias regionales. No representa un inventario exhaustivo.
+export const fichasRegionales: FichaRegional[] = [
+  { nombre: "Mono aullador de manto", cientifico: "Alouatta palliata mexicana", icono: "🐒", estados: ["07","20","27","30"], nota: "Primate de selvas tropicales. La fragmentación de la vegetación dificulta su desplazamiento.", fuente: "https://www.sev.gob.mx/servicios/publicaciones/serie_paradocencia/saraguatos.pdf", videoNombre: "Mono aullador" },
+  { nombre: "Mono araña", cientifico: "Ateles geoffroyi", icono: "🐵", estados: ["04","07","20","23","27","30","31"], nota: "Se mueve entre las copas y contribuye a dispersar semillas. La fuente reúne registros de distintas fechas.", fuente: "https://conanp.gob.mx/conanp/dominios/especies/pdf_especies/mono_arania.pdf", videoNombre: "Mono araña" },
+  { nombre: "Tigrillo", cientifico: "Leopardus wiedii", icono: "🐈", estados: ["13","21","30"], nota: "Felino de bosques y selvas. Hay referencias regionales e históricas para estas entidades.", fuente: "https://www.conanp.gob.mx/promanp2018/Anexo2ConceptosyApoyoPROMANP2018DGORDEPCFINAL.pdf", fuenteExtra: "https://bitacora.semarnath.gob.mx/documentos/estatal/caracterizacion_210929.pdf", videoNombre: "Tigrillo" },
+  { nombre: "Guacamaya roja", cientifico: "Ara macao", icono: "🦜", estados: ["04","07","20","27","28","30"], nota: "Su distribución histórica incluyó estos estados. En Los Tuxtlas se han realizado reintroducciones.", fuente: "https://www.gob.mx/profepa/es/articulos/guacamaya-roja-ara-macao?idiom=es", videoNombre: "Guacamaya" },
+  { nombre: "Jaguar", cientifico: "Panthera onca", icono: "🐆", estados: ["04","07","12","14","15","16","18","20","22","23","24","25","26","27","28","30","31"], nota: "Existen registros publicados para estas regiones en diferentes fechas. Su presencia puede ser local y variable.", fuente: "https://conanp.gob.mx/conanp/dominios/especies/WEB/docs/pace/PACE-JAGUAR.pdf" },
+  { nombre: "Perrito llanero mexicano", cientifico: "Cynomys mexicanus", icono: "🐿️", estados: ["05","19","24","32"], nota: "Roedor de pastizales del noreste. En Zacatecas se han realizado acciones de reintroducción.", fuente: "https://www.gob.mx/conafor/es/articulos/perrito-llanero-mexicano-el-ingeniero-de-la-pradera" },
+  { nombre: "Ajolote de Xochimilco", cientifico: "Ambystoma mexicanum", icono: "🦎", estados: ["09"], nota: "Anfibio endémico del sistema de canales de Xochimilco, amenazado por la pérdida de hábitat.", fuente: "https://nuevaescuelamexicana.sep.gob.mx/contenido/recurso/ajolote/" },
+  { nombre: "Teporingo", cientifico: "Romerolagus diazi", icono: "🐇", estados: ["09","15","17","21","29"], nota: "Conejo de los zacatonales de la región volcánica del centro de México.", fuente: "https://www.gob.mx/conanp/prensa/sin-confirmar-presencia-de-teporingo-en-el-nevado-de-toluca-no-se-puede-declarar-extinto-en-este-sitio" },
+  { nombre: "Vaquita marina", cientifico: "Phocoena sinus", icono: "🐬", estados: ["02","26"], nota: "Marsopa endémica del Alto Golfo de California, cuya distribución se relaciona con las costas de Baja California y Sonora.", fuente: "https://www.biodiversidad.gob.mx/vacios/images/vaquitaMarina.pdf" },
+  { nombre: "Lobo mexicano", cientifico: "Canis lupus baileyi", icono: "🐺", estados: ["01","05","08","10","20","24","26","32"], nota: "La fuente describe su distribución histórica. Existen programas de recuperación y reintroducción.", fuente: "https://simec.conanp.gob.mx/Publicaciones2020/Publicaciones%20CONANP/Parte%203/Libros/2016%20Lobo%20gris%20mexicano.pdf" },
+  { nombre: "Guacamaya verde", cientifico: "Ara militaris", icono: "🦜", estados: ["06","08","10","11","12","14","15","16","17","18","19","20","22","24","25","26","28","32"], nota: "Sus poblaciones se distribuyen de forma fragmentada. Las referencias incluyen registros regionales de distintas fechas.", fuente: "https://sistemas.sectur.gob.mx/dgots/09-estudio-cct-localidades-tren-maya.pdf" },
+  { nombre: "Conejo de la Isla San José", cientifico: "Sylvilagus mansuetus", icono: "🐇", estados: ["03"], nota: "Conejo insular de distribución muy restringida en el golfo de California.", fuente: "https://ciencia.unam.mx/leer/1242/los-conejos-y-las-liebres-que-viven-en-mexico" },
+];

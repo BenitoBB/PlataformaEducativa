@@ -1,0 +1,61 @@
+.school-lookup {
+  margin: 0 24px 18px;
+  padding: 16px 0 0;
+  border-top: 1px solid var(--line);
+  color: var(--deep);
+  font-family: 'DM Sans', sans-serif;
+}
+.school-lookup h3 {
+  margin: 0 0 10px;
+  color: var(--deep);
+  font: 600 13px 'Playfair Display', serif;
+}
+.school-choice {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #657364;
+  font: 600 10px 'DM Sans', sans-serif;
+}
+.school-choice input { accent-color: var(--green); }
+.school-form { display: flex; align-items: end; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+.school-form label { flex: 1 1 160px; color: #657364; font: 700 9px 'DM Sans', sans-serif; }
+.school-form input {
+  display: block;
+  width: 100%;
+  margin-top: 7px;
+  border: 1px solid #e7e9e1;
+  border-radius: 6px;
+  padding: 10px 11px;
+  background: #fcfcfa;
+  color: #405143;
+  font: 11px 'DM Sans', sans-serif;
+  outline-color: #93a782;
+}
+.school-form button {
+  min-width: 96px;
+  min-height: 34px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 6px;
+  padding: 10px 13px;
+  background: var(--green);
+  color: white;
+  font: 600 10px 'DM Sans', sans-serif;
+  cursor: pointer;
+}
+.school-spinner { width: 16px; height: 16px; border: 2px solid #ffffff66; border-top-color: #fff; border-radius: 50%; animation: school-spin .7s linear infinite; }
+@keyframes school-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .school-spinner { animation-duration: 1.8s; } }
+.school-result { display: grid; gap: 4px; margin-top: 10px; padding: 10px; border-radius: 6px; background: #edf1e9; color: #405143; font-size: 10px; }
+.school-lookup p { font: 10px/1.5 'DM Sans', sans-serif; color: #778278; margin: 8px 0 0; }
+.visual-dark .school-lookup, .visual-dark .school-lookup h3, .visual-dark .school-choice, .visual-dark .school-form label { color: #e8eee3; border-color: #405244; }
+.visual-dark .school-form input, .visual-dark .school-result { background: #26372b; color: #e8eee3; border-color: #526353; }
+.visual-dark .school-lookup p { color: #c0cbbd; }
+@media (max-width: 700px) {
+  .school-lookup { margin: 0 0 16px; }
+  .school-choice, .school-form label { font-size: 10px; }
+  .school-form input { font-size: 12px; }
+  .school-form button { min-height: 36px; }
+}

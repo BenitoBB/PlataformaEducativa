@@ -1,0 +1,39 @@
+.didactic-intro,.state-explanation { font: 12px/1.6 'DM Sans',sans-serif; color: #687668; }
+.didactic-map-frame { border: 1px solid var(--line); background: #edf1e8; border-radius: 12px; padding: 12px; overflow: hidden; }
+.state-map-svg { display: block; width: 100%; max-height: 570px; overflow: visible; }
+.map-canvas { position: relative; width: min(100%, 810px); aspect-ratio: 900 / 630; margin: auto; }
+.map-canvas .state-map-svg { width: 100%; height: 100%; max-height: none; }
+.map-emoji-group { position: absolute; transform: translate(-50%,-50%); display: flex; flex-wrap: wrap; justify-content: center; width: max-content; max-width: 70px; gap: 2px; pointer-events: none; }
+.map-emoji-group button { display: grid; place-items: center; width: 25px; height: 25px; padding: 0; border: 1px solid #dce5d7; border-radius: 50%; background: #fffdf4; font-size: 15px; cursor: pointer; pointer-events: auto; box-shadow: 0 1px 4px #183c2933; }
+.map-emoji-group button:hover,.map-emoji-group button:focus-visible { transform: scale(1.18); z-index: 2; }
+@media(max-width:700px) { .map-emoji-group { max-width: 44px; } .map-emoji-group button { width: 19px; height: 19px; font-size: 11px; } }
+.state-map-svg path { fill: #2f6044; stroke: #edf1e8; stroke-width: 1.1; stroke-linejoin: round; cursor: pointer; transform-box: fill-box; transform-origin: center; transition: transform .2s ease, fill .2s ease; }
+.state-map-svg path:hover,.state-map-svg path:focus-visible { fill: #477b58; transform: scale(1.035); stroke: #fff; stroke-width: 2; outline: none; }
+.map-hint { text-align: center; color: #526a54; font: 10px 'DM Sans',sans-serif; padding: 5px; }
+.state-select { display: flex; align-items: center; gap: 10px; margin-top: 14px; font: 600 11px 'DM Sans',sans-serif; color: #657364; }
+.state-select select { border: 1px solid var(--line); border-radius: 6px; padding: 8px; background: #fff; color: var(--deep); font: 11px 'DM Sans',sans-serif; }
+.didactic-source { font: 10px/1.5 'DM Sans',sans-serif; color: #778278; }
+.didactic-source a,.state-species-list a { color: #2f6044; }
+.state-dialog { width: min(590px, calc(100% - 24px)); max-height: 85vh; padding: 0; border: 1px solid var(--line); border-radius: 14px; background: var(--paper); color: var(--deep); box-shadow: 0 24px 70px #14251b40; }
+.state-dialog::backdrop { background: #14251bb3; backdrop-filter: blur(3px); }
+.state-dialog-content { position: relative; padding: 26px; }
+.state-dialog h2 { margin: 7px 28px 10px 0; }
+.state-dialog h3 { font: 600 16px 'Playfair Display',serif; margin: 20px 0 10px; }
+.state-dialog h3 small { font: 600 11px 'DM Sans',sans-serif; color: #778278; }
+.state-species-list { list-style: none; padding: 0; display: grid; gap: 8px; }
+.state-species-list li,.state-videos button { display: flex; gap: 10px; border: 1px solid var(--line); background: #fff; border-radius: 8px; padding: 11px; }
+.state-species-icon { font-size: 25px; }
+.state-species-list strong,.state-species-list i,.state-videos strong,.state-videos small { display: block; }
+.state-species-list strong,.state-videos strong { font: 700 12px 'DM Sans',sans-serif; }
+.state-species-list i,.state-species-list p,.state-species-list a,.state-videos small { font: 11px/1.5 'DM Sans',sans-serif; color: #687668; }
+.state-species-list i { font-style: italic; }
+.state-species-list p { margin: 4px 0; }
+.state-videos { display: grid; gap: 7px; }
+.state-videos button { align-items: center; text-align: left; color: inherit; cursor: pointer; }
+.state-videos button span { font-size: 22px; }
+.state-videos button b { margin-left: auto; }
+.state-dialog-dark { background: #202f25; color: #e8eee3; border-color: #405244; }
+.state-dialog-dark .state-species-list li,.state-dialog-dark .state-videos button { background: #26372b; border-color: #405244; }
+.state-dialog-dark p,.state-dialog-dark i,.state-dialog-dark small,.state-dialog-dark a { color: #c0cbbd; }
+@media(max-width:700px) { .didactic-map-frame { padding: 5px; } .state-dialog-content { padding: 20px 16px; } .state-select { flex-wrap: wrap; } }
+@media(prefers-reduced-motion:reduce) { .state-map-svg path { transition: none; } .state-map-svg path:hover,.state-map-svg path:focus-visible { transform: none; } }
