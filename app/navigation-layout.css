@@ -60,6 +60,7 @@
 
 @media (max-width: 700px) {
   .mobile-hide-eyebrow { display: none; }
+  .mobile-profile-section .profile-eyebrow { display: none; }
   .species-eyebrow { display: none; }
   .sidebar {
     position: fixed;

@@ -4,7 +4,7 @@ import { SchoolLookup } from "./school-lookup";
 
 export function ProfileContent({ notify }: { notify: (message: string) => void }) {
   return <>
-    <div className="section-heading"><div><div className="eyebrow">TU ESPACIO PERSONAL</div><h2>Mi perfil <span>✳</span></h2></div></div>
+    <div className="section-heading"><div><div className="eyebrow profile-eyebrow">TU ESPACIO PERSONAL</div><h2>Mi perfil <span>✳</span></h2></div></div>
     <div className="profile-card">
       <div className="profile-cover"><span>🌿</span></div>
       <div className="profile-main">
